@@ -4,7 +4,7 @@ import { filterByTitle } from '../actions/blogs'
 
 const Blogs = async ({ searchParams, }: { searchParams: Promise<{ filter?: string }> }) => {
   const { filter = '' } = await searchParams
-  const allblogs = getBlogs()
+  const allblogs = await getBlogs()
   const blogs = allblogs.filter((blog) => blog.title.toLowerCase().includes(filter.toLowerCase()))
   const sortedBlogs = [...blogs].sort((a, b) => b.likes - a.likes)
   
