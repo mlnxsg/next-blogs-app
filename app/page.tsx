@@ -1,9 +1,9 @@
+import Homepage from './components/homepage.mdx'
+
 const Home = () => {
   return (
-    <div>
-      <div>
-        <h2>blogs app</h2>
-      </div>
+    <div className="markdown max-w-2xl mx-auto p-6">
+        <Homepage />
     </div>
   )
 }
